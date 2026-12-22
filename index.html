@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eef7ff"><meta name="description" content="Мой личный план бега и силовых.">
+<meta name="apple-mobile-web-app-capable" content="yes"><title>Мой план тренировок</title>
+<style>:root{--bg:#eef7ff;--surface:#fff;--ink:#102e49;--muted:#4d667c;--accent:#176ba8;--light:#ddecff;--line:#d9e8f5;--orange:#9a693c;--mint:#b6ddff;--shadow:0 6px 26px rgba(34,58,39,.07)}*{box-sizing:border-box}html{font-size:16px}body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;min-height:44px;border:0;color:inherit}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #297db9;outline-offset:2px}.shell{max-width:640px;margin:auto;padding:0 18px 98px}.top{padding:27px 2px 17px;display:flex;align-items:center;justify-content:space-between}.eyebrow{font-weight:650;font-size:.88rem;color:var(--muted);margin:0 0 4px}h1{font-size:2rem;line-height:1.1;letter-spacing:-.06em;margin:0}h2{font-size:1.4rem;line-height:1.2;letter-spacing:-.035em;margin:0 0 10px}h3{font-size:1.06rem;margin:0;line-height:1.4}.top-icon{border-radius:50%;width:48px;height:48px;display:grid;place-items:center;background:var(--accent);color:white;font-size:1.5rem}.card{background:var(--surface);border:1px solid var(--line);border-radius:19px;padding:17px;margin-bottom:12px;box-shadow:var(--shadow)}.intro{background:var(--accent);color:white;border-color:transparent;padding:20px}.intro p{margin:7px 0 0;color:#e4f2ff}.intro h2{font-size:1.64rem}.intro .meta{color:#d3eaff;font-size:.92rem}.target{margin-top:16px;padding:13px;border-radius:12px;background:#ffffff1a;display:flex;justify-content:space-between;align-items:center;gap:12px}.target strong{display:block;font-size:1.3rem}.target small{font-size:.875rem}.badge{display:inline-flex;padding:4px 10px;border-radius:20px;background:var(--light);color:var(--accent);font-size:.84rem;font-weight:650;white-space:nowrap}.intro .badge{color:white;background:#ffffff27}.muted{color:var(--muted);font-size:.91rem}.date-nav{display:flex;gap:8px;align-items:center;justify-content:space-between;margin:9px 0 14px}.date-nav button,.btn-lite{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:650}.date-nav button:disabled{opacity:.42;cursor:default}.date-nav .mid{text-align:center}.date-nav .mid strong{display:block;font-size:1.08rem}.section-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}.section-head h2{margin:0}.step{padding:12px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}.step strong{font-size:1.02rem;display:block}.step .speed{font-weight:700;white-space:nowrap;text-align:right;font-size:.95rem}.step .speed small{display:block;font-size:.85rem;font-weight:400;color:var(--muted)}.repeat{border-radius:12px;background:var(--bg);padding:10px 12px;margin:6px 0}.repeat .step{padding:8px 0}.repeat .step:first-of-type{border-top:0}.note{font-size:.9rem;color:var(--muted);margin:10px 0 0}.hint{background:var(--light);border-radius:12px;padding:11px 12px;margin:10px 0;font-size:.9rem;color:#114674}.log-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.field label{display:block;font-size:.89rem;font-weight:650;margin-bottom:5px}.field input,.weight input,textarea{width:100%;border:1px solid #c4dcf0;border-radius:11px;background:#f7fbff;color:var(--ink);padding:12px;min-height:45px}.field input{font-size:1.08rem}.row-ex{display:grid;grid-template-columns:30px minmax(0,1fr) 91px;align-items:center;gap:10px;padding:13px 0;border-top:1px solid var(--line)}.row-ex:first-of-type{border-top:0}.check{margin:0;width:25px;height:25px;accent-color:var(--accent);cursor:pointer}.row-ex.done h3{color:var(--muted);text-decoration:line-through}.weight{text-align:right}.weight input{padding:9px 7px;text-align:right;font-weight:600;max-width:90px;min-height:42px}.weight small{display:block;color:var(--muted);font-size:.75rem;line-height:1.2;margin-top:4px}.ex-reps{font-size:.91rem;color:var(--muted);margin-top:3px}.ex-hint{font-size:.83rem;color:var(--muted);margin:3px 0 0}.mood{display:flex;gap:8px;margin:8px 0 14px}.mood button{flex:1;background:var(--bg);border:1px solid var(--line);border-radius:10px;font-size:.92rem;padding:9px 6px}.mood button.on{background:var(--light);border-color:#519cca;color:var(--accent);font-weight:700}.primary{display:block;width:100%;background:var(--accent);color:white;font-weight:750;border-radius:13px;padding:15px;margin-top:12px}.primary.done{background:var(--light);color:var(--accent);border:1px solid #91c7ef}.small-link{background:none;color:var(--accent);text-decoration:underline;padding:4px;font-size:.9rem}.bottom{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,640px);padding:8px 12px calc(7px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(3,1fr);background:#ffffffed;backdrop-filter:blur(16px);border-top:1px solid var(--line);z-index:20}.bottom button{background:transparent;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--muted);font-size:.79rem;font-weight:600;padding:7px 3px;border-radius:10px}.bottom button span{font-size:1.43rem;font-weight:700;line-height:1.1}.bottom button.active{background:var(--light);color:var(--accent)}.week{padding:14px 0}.week-title{font-size:1.04rem;display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-weight:750}.cal-row{min-height:58px;display:flex;gap:10px;justify-content:space-between;align-items:center;padding:11px 0;border-top:1px solid var(--line)}button.cal-row{width:100%;background:transparent;text-align:left}.cal-date{min-width:82px;font-weight:650;font-size:.9rem}.cal-label{flex:1;min-width:0}.cal-label strong{display:block;font-size:.99rem}.cal-label small{font-size:.83rem;color:var(--muted)}.status{font-size:.83rem;color:var(--accent);font-weight:700}.trip-card{background:var(--light);box-shadow:none}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.stat{padding:13px;background:var(--light);border-radius:14px}.stat strong{font-size:1.8rem;letter-spacing:-.04em;display:block;line-height:1.2}.stat span{font-size:.85rem;color:var(--muted)}.bar{height:9px;background:var(--line);border-radius:8px;overflow:hidden;margin:11px 0}.bar span{display:block;height:100%;background:var(--accent);border-radius:8px}.progress-row{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding:12px 0}.progress-row .content{flex:1}.progress-row .content strong{display:block}.distbar{height:6px;border-radius:6px;background:var(--light);overflow:hidden;margin-top:6px}.distbar span{display:block;height:100%;background:#559dd3;border-radius:6px}.progress-row time{min-width:66px;color:var(--muted);font-size:.86rem}.backup{display:flex;gap:8px;flex-wrap:wrap}.empty{text-align:center;padding:21px 10px;color:var(--muted)}.warning{border-radius:12px;background:#fff2df;padding:11px;margin:10px 0;color:#725025;font-size:.88rem}.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:90px;background:var(--ink);color:#fff;border-radius:12px;padding:12px 16px;z-index:30;box-shadow:var(--shadow);width:max-content;max-width:90%;font-size:.9rem}.note a{color:var(--accent)}@media(min-width:700px){.shell{padding-top:7px}.bottom{border:1px solid var(--line);border-radius:18px 18px 0 0}}@media(max-width:350px){.shell{padding-left:12px;padding-right:12px}.row-ex{grid-template-columns:26px minmax(0,1fr) 77px;gap:7px}.card{padding:13px}} 
+.intro.card{background:linear-gradient(125deg,#165c96,#2781bd);color:white}.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center;align-items:center}.cal button,.tools button,.change{border-radius:12px;background:#f2f7fc;padding:3px;font-size:14px}.cal button{min-width:0}.cal small{display:block;font-size:12px}.cal .gym,.tools .on{background:#c9e6ff;color:#104c82}.cal .dance{background:#eae5ff;color:#59458e}.cal .chosen{outline:2px solid #1669ae;outline-offset:-2px}.tools{display:flex;gap:6px;align-items:center;justify-content:space-between;margin:12px 0}.tools button{padding:6px 10px}.tools select,.tools input{width:100%;min-width:0;max-width:100%;font-size:16px;padding:8px;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink)}.change{width:100%;margin-top:8px}.cal button:disabled{opacity:.35}
+</style>
+
+</head><body>
+<div class="shell">
+<header class="top"><div><p class="eyebrow">23 дек — 26 фев</p><h1>Мой план</h1></div><div class="top-icon" aria-hidden="true">✦</div></header>
+<main id="main"></main>
+<nav class="bottom" aria-label="Разделы"><button data-tab="today" class="active"><span aria-hidden="true">⌂</span>Тренировка</button><button data-tab="calendar"><span aria-hidden="true">▦</span>Календарь</button><button data-tab="progress"><span aria-hidden="true">▥</span>Прогресс</button></nav>
+</div>
+<input type="file" id="import" accept=".json,application/json" hidden>
+<script>const exercise = (id,name,reps,unit='кг',hint='',last='')=>({id,name,reps,unit,hint,last});
+const exercises={
+ hip:exercise('hip','Ягодичный мост','3 × 10','кг','Работай с запасом в 2–3 повторения.'),
+ row:exercise('row','Горизонтальная тяга','3 × 10','блок','Записывай деление именно этого тренажёра.'),
+ pull:exercise('pull','Подтягивания в гравитроне','3 × 8–10','противовес','Чем больше противовес, тем легче.'),
+ press:exercise('press','Жим от груди в тренажёре','3 × 10','кг','Можно заменить привычными отжиманиями.'),
+ legs:exercise('legs','Жим ногами / присед к скамье','2 × 10','кг','Только знакомое движение без дискомфорта; можно пропустить.'),
+ deadbug:exercise('deadbug','Мёртвый жук (пресс)','2 × 8 на сторону','', 'Медленно, сохраняя контроль корпуса.'),
+ rdl:exercise('rdl','Румынская тяга','3 × 10','кг','Спина нейтральная; привычная техника.'),
+ lat:exercise('lat','Вертикальная тяга','3 × 10','блок','Контролируй движение.'),
+ dips:exercise('dips','Отжимания в гравитроне / тренажёре','3 × 10','помощь/блок','Выбери знакомый вариант; при необходимости жим от груди.'),
+ curl:exercise('curl','Сгибание рук на бицепс','3 × 10','кг','Без раскачивания.'),
+ abd:exercise('abd','Отведение бёдер в тренажёре','2 × 12','кг','По самочувствию, можно пропустить.'),
+ plank:exercise('plank','Планка','2 × 20–30 сек','', 'Остановись, если теряется техника.')
+};
+const templates={
+ A:{name:'Силовая А',sub:'Всё тело',items:['hip','row','pull','press','legs','deadbug']},
+ B:{name:'Силовая B',sub:'Облегчённая после танцев',items:['rdl','lat','dips','curl','abd','plank']},
+ C:{name:'Силовая C',sub:'Всё тело',items:['hip','rdl','row','lat','press','curl']}
+};
+const easy=(mins,speed)=>({type:'Лёгкий бег',main:mins,steps:[{text:'Спокойный бег',min:mins,speed}],note:'Держи темп, при котором можешь говорить короткими фразами. Ходьба на 1–2 минуты вместо бега — нормально.'});
+const steady=(mins,speed,note)=>({type:'Равномерный бег',main:mins,steps:[{text:'Ровный темп',min:mins,speed}],note:note||'Если устала после танцев, замени часть бега ходьбой. Не ускоряйся через дискомфорт.'});
+const interval=(base,fast,a,b)=>({type:'Бег со сменой темпа',main:22,steps:[{text:'Повтори 4 раза: спокойный бег',min:a,speed:base},{text:'Затем чуть быстрее',min:b,speed:fast},{text:'В конце лёгкий бег',min:2,speed:'7,2–7,6'}],note:'Это не спринт. Быстрые отрезки выполняй только при хорошем самочувствии; иначе беги спокойно в обычном темпе.',repeat:true});
+const test={type:'Контрольный бег',main:30,steps:[{text:'30 минут непрерывного комфортного бега',min:30,speed:'7,8–8,2'}],note:'Цель — 30 минут без ходьбы, около 4 км. Если тяжело, замедлись или перейди на шаг. Никаких попыток на максимум.'};
+const plan=[
+ {date:'2026-12-23',run:easy(22,'7,2–7,7'),strength:'B',phase:'Старт',light:true},
+ {date:'2026-12-25',run:steady(22,'7,4–7,8'),strength:'C',phase:'Старт'},
+ {date:'2027-01-11',run:easy(20,'7,1–7,5'),strength:'A',phase:'Возвращение',light:true},
+ {date:'2027-01-13',run:easy(20,'7,2–7,6'),strength:'B',phase:'Возвращение',light:true},
+ {date:'2027-01-15',run:steady(22,'7,3–7,7'),strength:'C',phase:'Возвращение',light:true},
+ {date:'2027-01-18',run:interval('7,4–7,7','8,1–8,3',4,1),strength:'A',phase:'Неделя 2'},
+ {date:'2027-01-20',run:easy(22,'7,2–7,6'),strength:'B',phase:'Неделя 2',light:true},
+ {date:'2027-01-22',run:steady(24,'7,5–7,8'),strength:'C',phase:'Неделя 2'},
+ {date:'2027-01-25',run:interval('7,5–7,8','8,2–8,4',4,1),strength:'A',phase:'Неделя 3'},
+ {date:'2027-01-27',run:easy(22,'7,2–7,6'),strength:'B',phase:'Неделя 3',light:true},
+ {date:'2027-01-29',run:steady(25,'7,6–7,9'),strength:'C',phase:'Неделя 3'},
+ {date:'2027-02-01',run:interval('7,5–7,8','8,2–8,4',3,2),strength:'A',phase:'Неделя 4'},
+ {date:'2027-02-03',run:easy(22,'7,2–7,6'),strength:'B',phase:'Неделя 4',light:true},
+ {date:'2027-02-05',run:steady(26,'7,6–7,9'),strength:'C',phase:'Неделя 4'},
+ {date:'2027-02-08',run:easy(22,'7,3–7,7'),strength:'A',phase:'Облегчённая неделя',light:true},
+ {date:'2027-02-10',run:easy(20,'7,2–7,6'),strength:'B',phase:'Облегчённая неделя',light:true},
+ {date:'2027-02-12',run:steady(28,'7,6–8,0','Сократи длительность до 24–26 минут, если восстановление неполное.'),strength:'C',phase:'Облегчённая неделя',light:true},
+ {date:'2027-02-15',run:interval('7,5–7,8','8,3–8,5',3,2),strength:'A',phase:'Неделя 6'},
+ {date:'2027-02-17',run:easy(20,'7,2–7,6'),strength:'B',phase:'Неделя 6',light:true},
+ {date:'2027-02-19',run:steady(26,'7,6–8,0','Спокойная пробежка перед контрольным днём. Не ставь рекорд.'),strength:'C',phase:'Неделя 6',light:true},
+ {date:'2027-02-22',run:test,strength:'A',phase:'Контроль прогресса',light:true}
+];
+const period={start:'2026-12-23',end:'2027-02-26',tripStart:'2026-12-26',tripEnd:'2027-01-10'};
+
+exercises.dips.unit='блок';
+exercises.hyper=exercise('hyper','Гиперэкстензия','2 × 10','кг','Можно без дополнительного веса.');
+test.speed='8,0';
+test.steps[0].speed='8,0 по силам';
+test.note='Для 4 км за 30 минут нужна средняя скорость 8 км/ч. Разминка отдельно. Если темп даётся тяжело, замедлись или перейди на шаг.';
+plan.push({date:'2027-02-24',run:easy(20,'7,2–7,6'),strength:'B',light:true,phase:'Восстановление'},{date:'2027-02-26',run:{...test,note:'Если 22 февраля цель достигнута или ноги устали, выбери 20–22 минуты лёгкого бега. Повторять проверку необязательно.'},strength:'C',light:true,phase:'Запасной день'});
+
+"use strict";
+const KEY="training-diary-winter-2027-v1";
+const dateFmt=new Intl.DateTimeFormat("ru-RU",{day:"numeric",month:"long",weekday:"short"});
+const shortFmt=new Intl.DateTimeFormat("ru-RU",{day:"numeric",month:"short"});
+const moscowDate=()=>new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Moscow",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+const fromISO=s=>new Date(s+"T12:00:00");
+const formatDate=s=>dateFmt.format(fromISO(s));
+const formatShort=s=>shortFmt.format(fromISO(s)).replace(". "," ");
+const num=(v,d=1)=>Number(v).toLocaleString("ru-RU",{maximumFractionDigits:d});
+const escapeHtml=s=>String(s??"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;");
+const toObj=(x)=>x&&typeof x==="object"&&!Array.isArray(x)?x:{};
+let storageWorks=true, data={logs:{}};
+try{const raw=localStorage.getItem(KEY);if(raw){const parsed=JSON.parse(raw);data={logs:toObj(parsed.logs),dates:parsed.dates}}}catch(e){storageWorks=false}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({...data,dates:plan.map(p=>[p.original,p.date])}))}catch(e){storageWorks=false;notice("Запись не сохранилась в браузере. Скачай резервную копию.");}};
+function todayISO(){const parts=new Intl.DateTimeFormat("en",{timeZone:"Europe/Moscow",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());return ["year","month","day"].map(t=>parts.find(p=>p.type===t).value).join("-")}
+plan.forEach(p=>p.original=p.date);
+function restoreDates(pairs){
+ if(!Array.isArray(pairs))return;
+ const m=new Map(pairs),dates=plan.map(p=>m.get(p.original)||p.original);
+ if(new Set(dates).size!==plan.length||!dates.every(d=>typeof d==='string'&&/^202[67]-[0-9]{2}-[0-9]{2}$/.test(d)&&d>=period.start&&d<=period.end&&iso(fromISO(d))===d))return;
+ plan.forEach((p,i)=>p.date=dates[i]);plan.sort((a,b)=>a.date.localeCompare(b.date))
+}
+restoreDates(data.dates);
+let tab="today", current=Math.max(0,plan.findIndex(p=>p.date>=todayISO()));
+if(todayISO()>period.end)current=plan.length-1;
+function getLog(d){if(!data.logs[d])data.logs[d]={ex:{}};if(!data.logs[d].ex)data.logs[d].ex={};return data.logs[d]}
+function exLog(log,id){if(!log.ex[id])log.ex[id]={};return log.ex[id]}
+function previousWeight(id,date){
+ const earlier=Object.keys(data.logs).filter(d=>d<date).sort().reverse();
+ for(const d of earlier){const v=data.logs[d]?.ex?.[id]?.weight;if(v!==undefined&&v!=="")return v;}
+ return data.logs[period.start]?.ex?.[id]?.weight||"";
+}
+function notice(msg){let old=document.querySelector(".toast");if(old)old.remove();const t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=msg;document.body.append(t);setTimeout(()=>t.remove(),3000)}
+const checked=v=>v?"checked":"";
+function step(text,min,speed,extra=""){return `<div class="step"><div><strong>${escapeHtml(text)}</strong><span class="muted">${min} мин ${extra}</span></div><div class="speed">${escapeHtml(speed)}<small>км/ч</small></div></div>`}
+function runHTML(run){
+ const ss=run.steps;
+ const parts=run.repeat?`<div class="repeat"><strong>4 круга</strong>${step(ss[0].text.replace("Повтори 4 раза: ",""),ss[0].min,ss[0].speed)}${step(ss[1].text,ss[1].min,ss[1].speed)}</div>${step(ss[2].text,ss[2].min,ss[2].speed)}`:ss.map(s=>step(s.text,s.min,s.speed)).join("");
+ return step("Разминка · ходьба",5,"5,3–5,8")+parts+step("Заминка · ходьба",3,"4,5–5,5");
+}
+function today(){
+ const p=plan[current], log=getLog(p.date), strength=templates[p.strength], date= todayISO(), rel=p.date===date?"Сегодня":p.date>date?"Предстоящая тренировка":"Прошедшая тренировка";
+ document.querySelector("main").innerHTML= `
+ <section class="intro card"><div class="section-head"><span class="badge">${rel}</span><span class="meta">${escapeHtml(p.phase)}</span></div>
+ <h2>${formatDate(p.date)}</h2><p>${p.run.type} + ${strength.name}</p>
+ <div class="target"><div><small>Цель на 22 февраля</small><strong>30 мин · 4 км</strong></div><small>К лету<br><b>5 км / 30 мин</b></small></div></section>
+ <div class="date-nav"><button id="prev" ${current===0?"disabled":""} aria-label="Предыдущая тренировка">Назад</button><div class="mid"><strong>${current+1} из ${plan.length}</strong><span class="muted">${log.completed?"Выполнена":"По плану"}</span></div><button id="next" ${current===plan.length-1?"disabled":""} aria-label="Следующая тренировка">Далее</button></div>
+ ${p.date<period.tripStart&&date<period.tripStart?`<div class="hint">26 декабря – 10 января: перерыв в занятиях. Первая тренировка после возвращения — 11 января.</div>`:""}
+ <section class="card"><div class="section-head"><h2>Беговая дорожка</h2><span class="badge">${p.run.main+8} мин</span></div>
+ ${runHTML(p.run)}
+ <p class="note">${escapeHtml(p.run.note)}</p>
+ <div class="log-grid"><div class="field"><label for="distance">Дистанция блока, км</label><input id="distance" type="number" inputmode="decimal" step="0.01" min="0" max="30" placeholder="Например 3,8" value="${escapeHtml(log.distance??"")}"></div><div class="field"><label for="continuous">Без ходьбы, мин</label><input id="continuous" type="number" inputmode="decimal" step="0.5" min="0" max="60" placeholder="30" value="${escapeHtml(log.continuous??"")}"></div></div>
+ <p class="note">Дистанция основной части без разминки и заминки. Второе поле — самый длинный непрерывный отрезок.</p></section>
+ <section class="card"><div class="section-head"><h2>${strength.name}</h2><span class="badge">${p.light?"Легче":"45–60 мин"}</span></div><p class="muted">${strength.sub}. ${p.light?"Сегодня по 2 подхода, вес легче обычного.":"Основные упражнения — с 2–3 повторениями в запасе."} Отдых 60–120 сек.</p>
+ ${(log.items||strength.items).map(id=>{
+ const e=exercises[id],l=log.ex[id]||{},prev=previousWeight(id,p.date),rep=p.light?e.reps.replace(/^3 /,"2 "):e.reps;
+ return `<div class="row-ex ${l.done?"done":""}" data-id="${id}"><input type="checkbox" class="check" data-ex-check="${id}" aria-label="Выполнено: ${escapeHtml(e.name)}" ${checked(l.done)}><div><h3>${e.name}</h3><div class="ex-reps">${rep}</div><p class="ex-hint">${escapeHtml(e.hint)}</p></div>${e.unit?`<div class="weight"><input inputmode="decimal" type="text" maxlength="12" data-weight="${id}" aria-label="Рабочий вес: ${escapeHtml(e.name)}" placeholder="${prev?escapeHtml(prev):"—"}" value="${escapeHtml(l.weight??"")}"><small>${e.unit}${prev?" · прошл. "+escapeHtml(prev):""}</small></div>`:"<div></div>"}</div>`;
+ }).join("")}
+ <details><summary>Заменить упражнение</summary><div class="tools"><select id="oldEx" aria-label="Что заменить">${(log.items||strength.items).map(id=>'<option value="'+id+'">'+exercises[id].name+'</option>').join('')}</select></div><div class="tools"><select id="newEx" aria-label="На что заменить">${Object.keys(exercises).filter(id=>!(log.items||strength.items).includes(id)).map(id=>'<option value="'+id+'">'+exercises[id].name+'</option>').join('')}</select></div><button id="swap" class="change">Заменить на этот день</button></details><p class="note">После перерыва подбери более лёгкие веса. Выбирай вес по самочувствию.</p>
+ </section>
+ <section class="card"><h2>Как прошла тренировка?</h2><div class="mood" role="group" aria-label="Самочувствие">${["Хорошо","Нормально","Устала"].map(m=>`<button data-mood="${m}" class="${log.mood===m?"on":""}" aria-pressed="${log.mood===m}">${m}</button>`).join("")}</div><div class="field"><label for="notes">Заметка</label><textarea id="notes" rows="3" maxlength="1500" placeholder="Что получилось, где была усталость...">${escapeHtml(log.notes??"")}</textarea></div><button class="primary ${log.completed?"done":""}" id="complete">${log.completed?"✓ Тренировка выполнена — отменить отметку":"Отметить тренировку выполненной"}</button><p class="note">Записи сохраняются автоматически на этом устройстве.</p></section>
+ <details class="card"><summary><strong>Правила нагрузки</strong></summary><p class="note">Темп — ориентир. При усталости, боли в боку или плохом самочувствии замедлись, перейди на шаг или закончи тренировку. Не увеличивай вес, если техника ухудшается. Если боль в ногах возвращается, возникает повторяющаяся боль в боку или выраженная утомляемость, обратись к врачу; с прежними проблемами ног лучше согласовать рост беговой нагрузки со специалистом. При сильной или сохраняющейся боли прекрати занятие и обратись за медицинской помощью.</p><p class="note">Разминка и заминка включены в время блока. В длинные беговые дни при необходимости сократи силовую часть. <a href="https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/" target="_blank" rel="noopener">NHS: разминка и восстановление</a> · <a href="https://www.sportsmedtoday.com/side-stitch-va-236.htm" target="_blank" rel="noopener">О боли в боку</a>.</p></details>
+ ${!storageWorks?'<p class="warning">Автосохранение недоступно. Сделай резервную копию в разделе «Прогресс».</p>':""}`;
+ document.getElementById('swap').onclick=()=>{let old=document.getElementById('oldEx').value;if(log.ex[old]?.done)return notice('Сначала сними отметку выполнения');log.items=(log.items||strength.items).map(x=>x===old?document.getElementById('newEx').value:x);save();today()};
+ const saveField=(id,key)=>document.getElementById(id).addEventListener("input",e=>{log[key]=e.target.value;save()});
+ saveField("distance","distance");saveField("continuous","continuous");saveField("notes","notes");
+ document.querySelectorAll("[data-ex-check]").forEach(el=>el.addEventListener("change",()=>{exLog(log,el.dataset.exCheck).done=el.checked;el.closest(".row-ex").classList.toggle("done",el.checked);save()}));
+ document.querySelectorAll("[data-weight]").forEach(el=>el.addEventListener("input",()=>{exLog(log,el.dataset.weight).weight=el.value;save()}));
+ document.querySelectorAll("[data-mood]").forEach(el=>el.addEventListener("click",()=>{log.mood=log.mood===el.dataset.mood?"":el.dataset.mood;save();document.querySelectorAll("[data-mood]").forEach(b=>{b.classList.toggle("on",b.dataset.mood===log.mood);b.setAttribute("aria-pressed",b.dataset.mood===log.mood)})}));
+ document.getElementById("complete").onclick=()=>{log.completed=!log.completed;save();notice(log.completed?"Тренировка отмечена!":"Отметка снята");today()};
+ document.getElementById("prev").onclick=()=>{if(current>0){current--;render();window.scrollTo(0,0)}};
+ document.getElementById("next").onclick=()=>{if(current<plan.length-1){current++;render();window.scrollTo(0,0)}};
+}
+function iso(d){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-")}
+let selected=plan[current].date,week=false;
+const shift=(s,n)=>{let d=fromISO(s);d.setDate(d.getDate()+n);return iso(d)};
+const kind=d=>plan.find(p=>p.date===d)?.strength||(d>=period.tripStart&&d<=period.tripEnd?'Пауза':[2,4].includes(fromISO(d).getDay())?'Танцы':'Отдых');
+function calendar(){
+ let first=week?selected:selected.slice(0,8)+'01',start=shift(first,-((fromISO(first).getDay()+6)%7)),i=plan.findIndex(p=>p.date===selected),p=plan[i],k=kind(selected);
+ const clamp=d=>d<period.start?period.start:d>period.end?period.end:d;
+ const month=n=>{let d=fromISO(first);d.setMonth(d.getMonth()+n);return iso(d)};
+ const back=week?shift(start,-7):month(-1),next=week?shift(start,7):month(1);
+ document.querySelector('main').innerHTML=`<section class="card"><h2>Календарь</h2><div class="tools"><button id="month" class="${week?'':'on'}">Месяц</button><button id="week" class="${week?'on':''}">Неделя</button><button id="now">Сегодня</button></div><div class="tools"><button id="earlier" ${(week?start:first)<=period.start?'disabled':''}>Назад</button><b>${week?formatShort(start)+' – '+formatShort(shift(start,6)):fromISO(first).toLocaleDateString('ru',{month:'long',year:'numeric'})}</b><button id="later" ${next>period.end?'disabled':''}>Далее</button></div><div class="cal">${'Пн Вт Ср Чт Пт Сб Вс'.split(' ').map(x=>'<small>'+x+'</small>').join('')}${Array.from({length:week?7:42},(_,j)=>{
+ let d=shift(start,j),t=kind(d),off=d<period.start||d>period.end;
+ if(!week&&d.slice(0,7)!==first.slice(0,7))return '<span></span>';
+ return `<button data-day="${d}" ${off?'disabled':''} class="${t.length===1?'gym':t==='Танцы'?'dance':''} ${selected===d?'chosen':''}">${+d.slice(-2)}<small>${off?'':data.logs[d]?.completed?'✓':t==='Танцы'?'Т':t.length===1?t:'·'}</small></button>`
+ }).join('')}</div><p class="note">A, B, C — зал · Т — танцы · ✓ выполнено</p></section><section class="card"><h2>${formatDate(selected)}</h2>${p?`<p>${p.run.type} · ${p.run.main+8} мин</p><p>${templates[k].name} ${data.logs[selected]?.completed?'✓':''}</p><button class="primary" id="openDay">Открыть тренировку</button><details><summary>Перенести тренировку</summary><div class="tools"><input type="date" id="when" min="${period.start}" max="${period.end}" value="${selected}"><button id="move">Перенести</button></div></details>`:k==='Пауза'?'Перерыв':k==='Танцы'?'Кавказские танцы · 60 мин':'Отдых'}</section>`;
+ const go=d=>{selected=clamp(d);calendar()},on=(id,f)=>document.getElementById(id).onclick=f;
+ on('month',()=>{week=false;calendar()});on('week',()=>{week=true;calendar()});on('now',()=>go(todayISO()));on('earlier',()=>go(back));on('later',()=>go(next));
+ document.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>go(b.dataset.day));
+ if(!p)return;
+ on('openDay',()=>{current=i;tab='today';render();scrollTo(0,0)});
+ on('move',()=>{let d=document.getElementById('when').value;if(!d||d!==clamp(d)||kind(d)!=='Отдых')return notice('Выбери свободный день отдыха в пределах плана.');
+ if(data.logs[selected]?.completed)return notice('Завершённую тренировку переносить нельзя.');
+ data.logs[d]=getLog(selected);delete data.logs[selected];p.date=d;plan.sort((a,b)=>a.date.localeCompare(b.date));current=plan.indexOf(p);save();go(d);notice('Дата изменена')});
+}
+function progress(){
+ const completed=plan.filter(p=>data.logs[p.date]?.completed).length;
+ const logs=plan.map(p=>({date:p.date, ...data.logs[p.date]})).filter(l=>Number(l.distance)>0||Number(l.continuous)>0);
+ const bestDist=Math.max(0,...logs.map(l=>Number(l.distance)||0)),bestRun=Math.max(0,...logs.map(l=>Number(l.continuous)||0));
+ const targetRuns=logs.filter(l=>Number(l.continuous)===30&&Number(l.distance)>0);const best30=Math.max(0,...targetRuns.map(l=>Number(l.distance)||0));
+ const latestWeights=Object.keys(exercises).map(id=>({e:exercises[id],w:previousWeight(id,"9999-12-31")})).filter(x=>x.e.unit&&x.w!=="");
+ document.querySelector("main").innerHTML=`<section class="intro card"><h2>Мой прогресс</h2><p>Следим за выносливостью и стабильностью, без гонки за весом тела.</p><div class="target"><div><small>Посещения зала</small><strong>${completed} / ${plan.length}</strong></div><strong>${Math.round(completed/plan.length*100)}%</strong></div><div class="bar"><span style="width:${completed/plan.length*100}%;background:#aadeff"></span></div></section>
+ <section class="card"><h2>Бег</h2><div class="stats"><div class="stat"><strong>${bestRun?num(bestRun):"—"} <small>мин</small></strong><span>Лучший непрерывный бег</span></div><div class="stat"><strong>${bestDist?num(bestDist,2):"—"} <small>км</small></strong><span>Лучшая дистанция блока</span></div></div><p class="muted" style="margin-bottom:3px">Цель: 30 минут без ходьбы</p><div class="bar"><span style="width:${Math.min(bestRun/30,1)*100}%"></span></div><p class="muted" style="margin-bottom:3px">Дистанция при 30 мин непрерывного бега: ${best30?num(best30,2)+" км":"ещё нет записи"} / 4 км</p><div class="bar"><span style="width:${Math.min(best30/4,1)*100}%"></span></div></section>
+ <section class="card"><h2>Последние пробежки</h2>${logs.length?logs.slice().reverse().map(l=>`<div class="progress-row"><time>${formatShort(l.date)}</time><div class="content"><strong>${Number(l.distance)>0?num(l.distance,2)+" км":"—"} · ${Number(l.continuous)>0?num(l.continuous)+" мин без ходьбы":"—"} </strong><span class="muted">${escapeHtml(l.mood||"")}</span><div class="distbar"><span style="width:${Math.min((Number(l.distance)||0)/5,1)*100}%"></span></div></div></div>`).join(""):'<p class="empty">Внеси результат первой пробежки — здесь появится история.</p>'}</section>
+ <section class="card"><h2>Последние рабочие веса</h2>${latestWeights.map(({e,w})=>`<div class="progress-row"><div class="content">${escapeHtml(e.name)}</div><strong>${escapeHtml(w)} ${escapeHtml(e.unit)}</strong></div>`).join("")||'<p class="empty">Пока нет записей.</p>'}<p class="note">Показаны последние записанные веса.</p></section>
+ <section class="card"><h2>Резервная копия</h2><p class="muted">История хранится в браузере на этом устройстве. Для переноса на другое устройство скачай копию и загрузи её там.</p><div class="backup"><button class="btn-lite" id="export">Скачать копию</button><button class="btn-lite" id="load">Загрузить копию</button></div></section>`;
+ document.getElementById("export").onclick=()=>{const blob=new Blob([JSON.stringify({version:1,logs:data.logs,dates:plan.map(p=>[p.original,p.date])},null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);let a=document.createElement("a");a.href=url;a.download="Мои-тренировки.json";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000)};
+ document.getElementById("load").onclick=()=>document.getElementById("import").click();
+}
+function render(){
+ document.querySelectorAll("[data-tab]").forEach(b=>{b.classList.toggle("active",b.dataset.tab===tab);if(b.dataset.tab===tab)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
+ if(tab==="today")today();else if(tab==="calendar")calendar();else progress();
+}
+document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{tab=b.dataset.tab;if(tab==="calendar")selected=plan[current].date;render();window.scrollTo(0,0)});
+document.getElementById("import").addEventListener("change",async e=>{
+ const file=e.target.files[0];if(!file)return;
+ try{const parsed=JSON.parse(await file.text());if(parsed.version!==1||!parsed.logs||typeof parsed.logs!=="object")throw Error("format");
+ const imported={};for(const date of Object.keys(parsed.logs)){if(!/^202[67]-[0-9]{2}-[0-9]{2}$/.test(date))continue;const val=parsed.logs[date];if(val&&typeof val==="object"&&!Array.isArray(val)){
+  const l={completed:!!val.completed,ex:{},distance:String(val.distance??"").slice(0,12),continuous:String(val.continuous??"").slice(0,12),mood:String(val.mood??"").slice(0,30),notes:String(val.notes??"").slice(0,1500)};
+  for(const id of Object.keys(exercises)){const x=val.ex?.[id];if(x&&typeof x==="object")l.ex[id]={weight:String(x.weight??"").slice(0,12),done:!!x.done}}
+  if(Array.isArray(val.items)&&val.items.length===6&&val.items.every(x=>typeof x==='string'&&Object.hasOwn(exercises,x))&&new Set(val.items).size===6)l.items=val.items;
+ imported[date]=l;
+ }}
+ if(Object.keys(imported).length===0)throw Error("empty");
+ if(!confirm("Загрузить записи из резервной копии? Совпадающие даты будут заменены.")){e.target.value="";return}
+ restoreDates(parsed.dates);data.logs={...data.logs,...imported};save();render();notice("Резервная копия загружена.");
+ }catch(err){notice("Не удалось загрузить файл. Выбери копию из приложения.")}finally{e.target.value=""}
+});
+render();
+</script>
+</body></html>
